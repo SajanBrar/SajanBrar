@@ -1,3 +1,7 @@
-*Areas of Interest:* Kernels, ML, DL, Statistics. <br><br> *How to reach me:* sajanbrar009@gmail.com<br><br> Also interested in Books, Literature, Poetry, History and Philosophy.
+# Sajanjit Singh Brar
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sajanbrar) 
+**Research Interests:** Kernel Methods, Machine Learning, Deep Learning, and Statistics.
+
+**Other Interests:** Books, Literature, Poetry, History, and Philosophy.
+
+[Email](mailto:sajanbrar009@gmail.com) · [LinkedIn](https://linkedin.com/in/sajanbrar) · [Curriculum Vitae (PDF)](https://drive.google.com/file/d/1c7wzShrnGeqitOU-6srp7-G3YvUQltnk/view?usp=sharing)
